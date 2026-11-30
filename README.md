@@ -6,7 +6,7 @@ na qual salva as informações como o título e o conteúdo da nota no formato J
 1. Baixe clicando no botão código
 2. Clique em Download Zip
 3. Descompacte o arquivo
-4. Após descompactar garante que você está na pasta do projeto /Notas-Csharp-master ou /Notas-Csharp
+4. Após descompactar garante que você está na pasta do projeto **/Notas-Csharp-master** ou **/Notas-Csharp**
 5. Rode-o na sua máquina com o seguinte comando: dotnet run (garanta que você tenha a versão 10 ou superior do .NET instalada)
 
 ## Objetivo:
